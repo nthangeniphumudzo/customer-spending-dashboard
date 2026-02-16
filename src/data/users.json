@@ -1,0 +1,34 @@
+[
+  {
+    "id": "12345",
+    "email": "john.doe@email.com",
+    "password": "password123",
+    "name": "John Doe-test",
+    "joinDate": "2023-01-15",
+    "accountType": "premium"
+  },
+  {
+    "id": "23456",
+    "email": "jane.smith@email.com",
+    "password": "password123",
+    "name": "Jane Smith",
+    "joinDate": "2023-03-20",
+    "accountType": "standard"
+  },
+  {
+    "id": "34567",
+    "email": "mike.johnson@email.com",
+    "password": "password123",
+    "name": "Mike Johnson",
+    "joinDate": "2023-06-10",
+    "accountType": "premium"
+  },
+  {
+    "id": "45678",
+    "email": "sarah.williams@email.com",
+    "password": "password123",
+    "name": "Sarah Williams",
+    "joinDate": "2023-09-05",
+    "accountType": "standard"
+  }
+]

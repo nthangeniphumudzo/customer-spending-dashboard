@@ -1,0 +1,823 @@
+{
+  "12345": {
+    "profile": {
+      "customerId": "12345",
+      "name": "John Doe-test",
+      "email": "john.doe@email.com",
+      "joinDate": "2023-01-15",
+      "accountType": "premium",
+      "totalSpent": 15420.5,
+      "currency": "USD",
+      "accountNumber": "1234567890",
+      "balance": 125000.5
+    },
+    "spendingSummary": {
+      "period": "30d",
+      "totalSpent": 4250.75,
+      "transactionCount": 47,
+      "averageTransaction": 90.44,
+      "topCategory": "Groceries",
+      "comparedToPrevious": {
+        "spentChange": 12.5,
+        "transactionChange": -3.2
+      }
+    },
+    "spendingByCategory": {
+      "dateRange": {
+        "startDate": "2024-08-16",
+        "endDate": "2024-09-16"
+      },
+      "totalAmount": 4250.75,
+      "categories": [
+        {
+          "name": "Groceries",
+          "amount": 1250.3,
+          "percentage": 29.4,
+          "transactionCount": 15,
+          "color": "#FF6B6B",
+          "icon": "shopping-cart"
+        },
+        {
+          "name": "Entertainment",
+          "amount": 890.2,
+          "percentage": 20.9,
+          "transactionCount": 8,
+          "color": "#4ECDC4",
+          "icon": "film"
+        },
+        {
+          "name": "Transportation",
+          "amount": 680.45,
+          "percentage": 16,
+          "transactionCount": 12,
+          "color": "#45B7D1",
+          "icon": "car"
+        },
+        {
+          "name": "Dining",
+          "amount": 520.3,
+          "percentage": 12.2,
+          "transactionCount": 9,
+          "color": "#F7DC6F",
+          "icon": "utensils"
+        },
+        {
+          "name": "Shopping",
+          "amount": 450.8,
+          "percentage": 10.6,
+          "transactionCount": 6,
+          "color": "#BB8FCE",
+          "icon": "shopping-bag"
+        },
+        {
+          "name": "Utilities",
+          "amount": 458.7,
+          "percentage": 10.8,
+          "transactionCount": 3,
+          "color": "#85C1E9",
+          "icon": "zap"
+        }
+      ]
+    },
+    "monthlyTrends": {
+      "trends": [
+        {
+          "month": "2024-03",
+          "totalSpent": 3890.25,
+          "transactionCount": 42,
+          "averageTransaction": 92.62
+        },
+        {
+          "month": "2024-04",
+          "totalSpent": 4150.8,
+          "transactionCount": 38,
+          "averageTransaction": 109.23
+        },
+        {
+          "month": "2024-05",
+          "totalSpent": 3750.6,
+          "transactionCount": 45,
+          "averageTransaction": 83.35
+        },
+        {
+          "month": "2024-06",
+          "totalSpent": 4200.45,
+          "transactionCount": 39,
+          "averageTransaction": 107.7
+        },
+        {
+          "month": "2024-07",
+          "totalSpent": 3980.3,
+          "transactionCount": 44,
+          "averageTransaction": 90.46
+        },
+        {
+          "month": "2024-08",
+          "totalSpent": 4250.75,
+          "transactionCount": 47,
+          "averageTransaction": 90.44
+        }
+      ]
+    },
+    "transactions": [
+      {
+        "id": "txn_123456",
+        "date": "2024-09-16T14:30:00Z",
+        "merchant": "Pick n Pay",
+        "category": "Groceries",
+        "amount": 245.8,
+        "description": "Weekly groceries",
+        "paymentMethod": "Credit Card",
+        "icon": "shopping-cart",
+        "categoryColor": "#FF6B6B",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_123457",
+        "date": "2024-09-15T10:15:00Z",
+        "merchant": "Netflix",
+        "category": "Entertainment",
+        "amount": 199,
+        "description": "Monthly subscription",
+        "paymentMethod": "Debit Order",
+        "icon": "film",
+        "categoryColor": "#4ECDC4",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_123458",
+        "date": "2024-09-14T08:20:00Z",
+        "merchant": "Uber",
+        "category": "Transportation",
+        "amount": 85.5,
+        "description": "Ride to work",
+        "paymentMethod": "Credit Card",
+        "icon": "car",
+        "categoryColor": "#45B7D1",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_123459",
+        "date": "2024-09-13T19:45:00Z",
+        "merchant": "Restaurant ABC",
+        "category": "Dining",
+        "amount": 320,
+        "description": "Dinner with friends",
+        "paymentMethod": "Credit Card",
+        "icon": "utensils",
+        "categoryColor": "#F7DC6F",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_123460",
+        "date": "2024-09-12T11:30:00Z",
+        "merchant": "Takealot",
+        "category": "Shopping",
+        "amount": 450.8,
+        "description": "Online purchase",
+        "paymentMethod": "Credit Card",
+        "icon": "shopping-bag",
+        "categoryColor": "#BB8FCE",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_123461",
+        "date": "2024-09-11T09:00:00Z",
+        "merchant": "Eskom",
+        "category": "Utilities",
+        "amount": 458.7,
+        "description": "Electricity bill",
+        "paymentMethod": "Debit Order",
+        "icon": "zap",
+        "categoryColor": "#85C1E9",
+        "type": "debit",
+        "status": "completed"
+      }
+    ],
+    "goals": [
+      {
+        "id": "goal_001",
+        "category": "Entertainment",
+        "monthlyBudget": 1000,
+        "currentSpent": 650.3,
+        "percentageUsed": 65.03,
+        "daysRemaining": 12,
+        "status": "on_track"
+      },
+      {
+        "id": "goal_002",
+        "category": "Groceries",
+        "monthlyBudget": 1500,
+        "currentSpent": 1450.8,
+        "percentageUsed": 96.72,
+        "daysRemaining": 12,
+        "status": "warning"
+      }
+    ]
+  },
+  "23456": {
+    "profile": {
+      "customerId": "23456",
+      "name": "Jane Smith",
+      "email": "jane.smith@email.com",
+      "joinDate": "2023-03-20",
+      "accountType": "standard",
+      "totalSpent": 9875.25,
+      "currency": "USD",
+      "accountNumber": "2345678901",
+      "balance": 45000
+    },
+    "spendingSummary": {
+      "period": "30d",
+      "totalSpent": 3120.5,
+      "transactionCount": 35,
+      "averageTransaction": 89.16,
+      "topCategory": "Shopping",
+      "comparedToPrevious": {
+        "spentChange": -5.2,
+        "transactionChange": 8.5
+      }
+    },
+    "spendingByCategory": {
+      "dateRange": {
+        "startDate": "2024-08-16",
+        "endDate": "2024-09-16"
+      },
+      "totalAmount": 3120.5,
+      "categories": [
+        {
+          "name": "Shopping",
+          "amount": 980.25,
+          "percentage": 31.4,
+          "transactionCount": 12,
+          "color": "#BB8FCE",
+          "icon": "shopping-bag"
+        },
+        {
+          "name": "Dining",
+          "amount": 750.8,
+          "percentage": 24.1,
+          "transactionCount": 10,
+          "color": "#F7DC6F",
+          "icon": "utensils"
+        },
+        {
+          "name": "Groceries",
+          "amount": 620.3,
+          "percentage": 19.9,
+          "transactionCount": 8,
+          "color": "#FF6B6B",
+          "icon": "shopping-cart"
+        },
+        {
+          "name": "Entertainment",
+          "amount": 450.15,
+          "percentage": 14.4,
+          "transactionCount": 5,
+          "color": "#4ECDC4",
+          "icon": "film"
+        },
+        {
+          "name": "Transportation",
+          "amount": 319,
+          "percentage": 10.2,
+          "transactionCount": 6,
+          "color": "#45B7D1",
+          "icon": "car"
+        }
+      ]
+    },
+    "monthlyTrends": {
+      "trends": [
+        {
+          "month": "2024-03",
+          "totalSpent": 2850,
+          "transactionCount": 32,
+          "averageTransaction": 89.06
+        },
+        {
+          "month": "2024-04",
+          "totalSpent": 3100.25,
+          "transactionCount": 35,
+          "averageTransaction": 88.58
+        },
+        {
+          "month": "2024-05",
+          "totalSpent": 2950.5,
+          "transactionCount": 33,
+          "averageTransaction": 89.41
+        },
+        {
+          "month": "2024-06",
+          "totalSpent": 3200.75,
+          "transactionCount": 36,
+          "averageTransaction": 88.91
+        },
+        {
+          "month": "2024-07",
+          "totalSpent": 3050,
+          "transactionCount": 34,
+          "averageTransaction": 89.71
+        },
+        {
+          "month": "2024-08",
+          "totalSpent": 3120.5,
+          "transactionCount": 35,
+          "averageTransaction": 89.16
+        }
+      ]
+    },
+    "transactions": [
+      {
+        "id": "txn_234561",
+        "date": "2024-09-16T15:20:00Z",
+        "merchant": "Zara",
+        "category": "Shopping",
+        "amount": 450,
+        "description": "Clothing purchase",
+        "paymentMethod": "Credit Card",
+        "icon": "shopping-bag",
+        "categoryColor": "#BB8FCE",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_234562",
+        "date": "2024-09-15T12:30:00Z",
+        "merchant": "Restaurant XYZ",
+        "category": "Dining",
+        "amount": 280.5,
+        "description": "Lunch meeting",
+        "paymentMethod": "Credit Card",
+        "icon": "utensils",
+        "categoryColor": "#F7DC6F",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_234563",
+        "date": "2024-09-14T09:15:00Z",
+        "merchant": "Woolworths",
+        "category": "Groceries",
+        "amount": 185.75,
+        "description": "Grocery shopping",
+        "paymentMethod": "Debit Card",
+        "icon": "shopping-cart",
+        "categoryColor": "#FF6B6B",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_234564",
+        "date": "2024-09-13T20:00:00Z",
+        "merchant": "Spotify",
+        "category": "Entertainment",
+        "amount": 99,
+        "description": "Music subscription",
+        "paymentMethod": "Debit Order",
+        "icon": "film",
+        "categoryColor": "#4ECDC4",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_234565",
+        "date": "2024-09-12T07:45:00Z",
+        "merchant": "Bolt",
+        "category": "Transportation",
+        "amount": 65,
+        "description": "Ride to airport",
+        "paymentMethod": "Credit Card",
+        "icon": "car",
+        "categoryColor": "#45B7D1",
+        "type": "debit",
+        "status": "completed"
+      }
+    ],
+    "goals": [
+      {
+        "id": "goal_003",
+        "category": "Shopping",
+        "monthlyBudget": 1200,
+        "currentSpent": 980.25,
+        "percentageUsed": 81.69,
+        "daysRemaining": 12,
+        "status": "warning"
+      },
+      {
+        "id": "goal_004",
+        "category": "Dining",
+        "monthlyBudget": 900,
+        "currentSpent": 750.8,
+        "percentageUsed": 83.42,
+        "daysRemaining": 12,
+        "status": "warning"
+      }
+    ]
+  },
+  "34567": {
+    "profile": {
+      "customerId": "34567",
+      "name": "Mike Johnson",
+      "email": "mike.johnson@email.com",
+      "joinDate": "2023-06-10",
+      "accountType": "premium",
+      "totalSpent": 22350.75,
+      "currency": "ZAR",
+      "accountNumber": "3456789012",
+      "balance": 187500
+    },
+    "spendingSummary": {
+      "period": "30d",
+      "totalSpent": 5680.25,
+      "transactionCount": 52,
+      "averageTransaction": 109.24,
+      "topCategory": "Transportation",
+      "comparedToPrevious": {
+        "spentChange": 18.3,
+        "transactionChange": 12.5
+      }
+    },
+    "spendingByCategory": {
+      "dateRange": {
+        "startDate": "2024-08-16",
+        "endDate": "2024-09-16"
+      },
+      "totalAmount": 5680.25,
+      "categories": [
+        {
+          "name": "Transportation",
+          "amount": 1850.5,
+          "percentage": 32.6,
+          "transactionCount": 18,
+          "color": "#45B7D1",
+          "icon": "car"
+        },
+        {
+          "name": "Groceries",
+          "amount": 1200.75,
+          "percentage": 21.1,
+          "transactionCount": 14,
+          "color": "#FF6B6B",
+          "icon": "shopping-cart"
+        },
+        {
+          "name": "Dining",
+          "amount": 980.2,
+          "percentage": 17.3,
+          "transactionCount": 12,
+          "color": "#F7DC6F",
+          "icon": "utensils"
+        },
+        {
+          "name": "Entertainment",
+          "amount": 850.3,
+          "percentage": 15,
+          "transactionCount": 5,
+          "color": "#4ECDC4",
+          "icon": "film"
+        },
+        {
+          "name": "Utilities",
+          "amount": 798.5,
+          "percentage": 14.1,
+          "transactionCount": 3,
+          "color": "#85C1E9",
+          "icon": "zap"
+        }
+      ]
+    },
+    "monthlyTrends": {
+      "trends": [
+        {
+          "month": "2024-03",
+          "totalSpent": 4850,
+          "transactionCount": 45,
+          "averageTransaction": 107.78
+        },
+        {
+          "month": "2024-04",
+          "totalSpent": 5200.25,
+          "transactionCount": 48,
+          "averageTransaction": 108.34
+        },
+        {
+          "month": "2024-05",
+          "totalSpent": 4950.5,
+          "transactionCount": 46,
+          "averageTransaction": 107.62
+        },
+        {
+          "month": "2024-06",
+          "totalSpent": 5400.75,
+          "transactionCount": 50,
+          "averageTransaction": 108.02
+        },
+        {
+          "month": "2024-07",
+          "totalSpent": 5150,
+          "transactionCount": 47,
+          "averageTransaction": 109.57
+        },
+        {
+          "month": "2024-08",
+          "totalSpent": 5680.25,
+          "transactionCount": 52,
+          "averageTransaction": 109.24
+        }
+      ]
+    },
+    "transactions": [
+      {
+        "id": "txn_345671",
+        "date": "2024-09-16T08:00:00Z",
+        "merchant": "Uber",
+        "category": "Transportation",
+        "amount": 125,
+        "description": "Commute to office",
+        "paymentMethod": "Credit Card",
+        "icon": "car",
+        "categoryColor": "#45B7D1",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_345672",
+        "date": "2024-09-15T18:30:00Z",
+        "merchant": "Checkers",
+        "category": "Groceries",
+        "amount": 320.5,
+        "description": "Weekly groceries",
+        "paymentMethod": "Credit Card",
+        "icon": "shopping-cart",
+        "categoryColor": "#FF6B6B",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_345673",
+        "date": "2024-09-14T19:00:00Z",
+        "merchant": "Restaurant ABC",
+        "category": "Dining",
+        "amount": 450,
+        "description": "Business dinner",
+        "paymentMethod": "Credit Card",
+        "icon": "utensils",
+        "categoryColor": "#F7DC6F",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_345674",
+        "date": "2024-09-13T21:15:00Z",
+        "merchant": "Disney+",
+        "category": "Entertainment",
+        "amount": 149,
+        "description": "Streaming subscription",
+        "paymentMethod": "Debit Order",
+        "icon": "film",
+        "categoryColor": "#4ECDC4",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_345675",
+        "date": "2024-09-12T10:00:00Z",
+        "merchant": "Vodacom",
+        "category": "Utilities",
+        "amount": 798.5,
+        "description": "Mobile and internet bill",
+        "paymentMethod": "Debit Order",
+        "icon": "zap",
+        "categoryColor": "#85C1E9",
+        "type": "debit",
+        "status": "completed"
+      }
+    ],
+    "goals": [
+      {
+        "id": "goal_005",
+        "category": "Transportation",
+        "monthlyBudget": 2000,
+        "currentSpent": 1850.5,
+        "percentageUsed": 92.53,
+        "daysRemaining": 12,
+        "status": "warning"
+      },
+      {
+        "id": "goal_006",
+        "category": "Entertainment",
+        "monthlyBudget": 1000,
+        "currentSpent": 850.3,
+        "percentageUsed": 85.03,
+        "daysRemaining": 12,
+        "status": "warning"
+      }
+    ]
+  },
+  "45678": {
+    "profile": {
+      "customerId": "45678",
+      "name": "Sarah Williams",
+      "email": "sarah.williams@email.com",
+      "joinDate": "2023-09-05",
+      "accountType": "standard",
+      "totalSpent": 6750.5,
+      "currency": "ZAR",
+      "accountNumber": "4567890123",
+      "balance": 32000
+    },
+    "spendingSummary": {
+      "period": "30d",
+      "totalSpent": 2150.25,
+      "transactionCount": 28,
+      "averageTransaction": 76.79,
+      "topCategory": "Groceries",
+      "comparedToPrevious": {
+        "spentChange": -8.5,
+        "transactionChange": -2.1
+      }
+    },
+    "spendingByCategory": {
+      "dateRange": {
+        "startDate": "2024-08-16",
+        "endDate": "2024-09-16"
+      },
+      "totalAmount": 2150.25,
+      "categories": [
+        {
+          "name": "Groceries",
+          "amount": 850.5,
+          "percentage": 39.5,
+          "transactionCount": 12,
+          "color": "#FF6B6B",
+          "icon": "shopping-cart"
+        },
+        {
+          "name": "Utilities",
+          "amount": 520.75,
+          "percentage": 24.2,
+          "transactionCount": 4,
+          "color": "#85C1E9",
+          "icon": "zap"
+        },
+        {
+          "name": "Transportation",
+          "amount": 380,
+          "percentage": 17.7,
+          "transactionCount": 8,
+          "color": "#45B7D1",
+          "icon": "car"
+        },
+        {
+          "name": "Entertainment",
+          "amount": 250,
+          "percentage": 11.6,
+          "transactionCount": 3,
+          "color": "#4ECDC4",
+          "icon": "film"
+        },
+        {
+          "name": "Dining",
+          "amount": 149,
+          "percentage": 6.9,
+          "transactionCount": 1,
+          "color": "#F7DC6F",
+          "icon": "utensils"
+        }
+      ]
+    },
+    "monthlyTrends": {
+      "trends": [
+        {
+          "month": "2024-03",
+          "totalSpent": 1950,
+          "transactionCount": 26,
+          "averageTransaction": 75
+        },
+        {
+          "month": "2024-04",
+          "totalSpent": 2100.25,
+          "transactionCount": 28,
+          "averageTransaction": 75.01
+        },
+        {
+          "month": "2024-05",
+          "totalSpent": 2000.5,
+          "transactionCount": 27,
+          "averageTransaction": 74.09
+        },
+        {
+          "month": "2024-06",
+          "totalSpent": 2200.75,
+          "transactionCount": 29,
+          "averageTransaction": 75.89
+        },
+        {
+          "month": "2024-07",
+          "totalSpent": 2050,
+          "transactionCount": 27,
+          "averageTransaction": 75.93
+        },
+        {
+          "month": "2024-08",
+          "totalSpent": 2150.25,
+          "transactionCount": 28,
+          "averageTransaction": 76.79
+        }
+      ]
+    },
+    "transactions": [
+      {
+        "id": "txn_456781",
+        "date": "2024-09-16T10:00:00Z",
+        "merchant": "Spar",
+        "category": "Groceries",
+        "amount": 185.25,
+        "description": "Grocery shopping",
+        "paymentMethod": "Debit Card",
+        "icon": "shopping-cart",
+        "categoryColor": "#FF6B6B",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_456782",
+        "date": "2024-09-15T14:00:00Z",
+        "merchant": "MTN",
+        "category": "Utilities",
+        "amount": 250,
+        "description": "Mobile phone bill",
+        "paymentMethod": "Debit Order",
+        "icon": "zap",
+        "categoryColor": "#85C1E9",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_456783",
+        "date": "2024-09-14T07:30:00Z",
+        "merchant": "Taxify",
+        "category": "Transportation",
+        "amount": 65,
+        "description": "Ride to work",
+        "paymentMethod": "Credit Card",
+        "icon": "car",
+        "categoryColor": "#45B7D1",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_456784",
+        "date": "2024-09-13T20:00:00Z",
+        "merchant": "Showmax",
+        "category": "Entertainment",
+        "amount": 99,
+        "description": "Streaming service",
+        "paymentMethod": "Debit Order",
+        "icon": "film",
+        "categoryColor": "#4ECDC4",
+        "type": "debit",
+        "status": "completed"
+      },
+      {
+        "id": "txn_456785",
+        "date": "2024-09-12T12:30:00Z",
+        "merchant": "McDonald's",
+        "category": "Dining",
+        "amount": 149,
+        "description": "Lunch",
+        "paymentMethod": "Debit Card",
+        "icon": "utensils",
+        "categoryColor": "#F7DC6F",
+        "type": "debit",
+        "status": "completed"
+      }
+    ],
+    "goals": [
+      {
+        "id": "goal_007",
+        "category": "Groceries",
+        "monthlyBudget": 1000,
+        "currentSpent": 850.5,
+        "percentageUsed": 85.05,
+        "daysRemaining": 12,
+        "status": "warning"
+      },
+      {
+        "id": "goal_008",
+        "category": "Utilities",
+        "monthlyBudget": 600,
+        "currentSpent": 520.75,
+        "percentageUsed": 86.79,
+        "daysRemaining": 12,
+        "status": "warning"
+      }
+    ]
+  }
+}
